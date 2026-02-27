@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prangya Paramita Pradhan - 3D Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <h2>Building Portfolio</h2>
+        </div>
+    </div>
+
+    <!-- 3D Scene Container -->
+    <div id="scene-container">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-content">
+                <div class="logo">
+                    <span class="logo-text">PPP</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#home" class="nav-link active">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#education" class="nav-link">Education</a>
+                    <a href="#skills" class="nav-link">Skills</a>
+                    <a href="#projects" class="nav-link">Projects</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+                <div class="hamburger">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- 3D Floating Elements -->
+        <div class="floating-elements">
+            <div class="floating-card floating-1">
+                <div class="card-content">
+                    <i class="fas fa-code"></i>
+                    <h3>Full-Stack</h3>
+                </div>
+            </div>
+            <div class="floating-card floating-2">
+                <div class="card-content">
+                    <i class="fas fa-robot"></i>
+                    <h3>AI/ML</h3>
+                </div>
+            </div>
+            <div class="floating-card floating-3">
+                <div class="card-content">
+                    <i class="fas fa-database"></i>
+                    <h3>Database</h3>
+                </div>
+            </div>
+            <div class="floating-card floating-4">
+                <div class="card-content">
+                    <i class="fas fa-flask"></i>
+                    <h3>Python</h3>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Sections -->
+        <main>
+            <!-- Home Section -->
+            <section id="home" class="section active">
+                <div class="home-content">
+                    <div class="hero-text">
+                        <h1 class="glitch-text" data-text="Prangya Paramita Pradhan">Prangya Paramita Pradhan</h1>
+                        <p class="subtitle">AI & ML Enthusiast | Full-Stack Developer</p>
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">2nd Year</span>
+                                <span class="stat-label">B.Tech CSE</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">5+</span>
+                                <span class="stat-label">Projects</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">3+</span>
+                                <span class="stat-label">Internships</span>
+                            </div>
+                        </div>
+                        <div class="cta-buttons">
+                            <button class="btn-primary" onclick="scrollToSection('about')">Explore My Work</button>
+                            <button class="btn-secondary" onclick="scrollToSection('contact')">Get In Touch</button>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="profile-glow"></div>
+                        <div class="profile-avatar">
+                            <div class="avatar-ring"></div>
+                            <div class="avatar-content">
+                                <span class="initials">PPP</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section id="about" class="section">
+                <div class="section-header">
+                    <h2><i class="fas fa-user"></i> About Me</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>
+                            I am a dedicated and passionate 2nd-year B.Tech student in Computer Science and Engineering 
+                            with a specialization in Artificial Intelligence and Machine Learning. I am highly interested 
+                            in Python programming, Machine Learning, and Full-Stack Development.
+                        </p>
+                        <p>
+                            I aim to enhance my technical skills, gain practical industry exposure, and contribute to 
+                            real-world software projects while continuously growing as a technology professional.
+                        </p>
+                        <div class="personal-info">
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Ganjam, Odisha, India</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>prangyaparamita20067@gmail.com</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-phone"></i>
+                                <span>9040560477</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <div class="stat-icon"><i class="fas fa-graduation-cap"></i></div>
+                            <div class="stat-content">
+                                <h3>Education</h3>
+                                <p>2nd Year B.Tech CSE (AI & ML)</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon"><i class="fas fa-certificate"></i></div>
+                            <div class="stat-content">
+                                <h3>Certifications</h3>
+                                <p>5+ Professional Certificates</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+                            <div class="stat-content">
+                                <h3>Projects</h3>
+                                <p>5+ Completed Projects</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Education Section -->
+            <section id="education" class="section">
+                <div class="section-header">
+                    <h2><i class="fas fa-graduation-cap"></i> Education</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Master's Degree in Computer Science</h3>
+                            <h4>University Name</h4>
+                            <p class="timeline-date">2024 - 2026</p>
+                            <p class="timeline-desc">Advanced studies in AI, Machine Learning, and Software Engineering</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Bachelor of Technology (B.Tech)</h3>
+                            <h4>Gandhi Institute of Engineering and Technology</h4>
+                            <p class="timeline-date">2022 - Present</p>
+                            <p class="timeline-desc">Computer Science and Engineering with specialization in AI & ML</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Higher Secondary Certificate (HSC)</h3>
+                            <h4>Gyana Vikash Higher Secondary School</h4>
+                            <p class="timeline-date">2020 - 2022</p>
+                            <p class="timeline-desc">Science Stream with Mathematics and Computer Science</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Secondary School Certificate (SSC)</h3>
+                            <h4>Ratneswar Vidyapitha</h4>
+                            <p class="timeline-date">2018 - 2020</p>
+                            <p class="timeline-desc">Completed secondary education with excellent academic record</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section id="skills" class="section">
+                <div class="section-header">
+                    <h2><i class="fas fa-laptop-code"></i> Technical Skills</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="skills-content">
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h3>Programming Languages</h3>
+                            <div class="skill-bars">
+                                <div class="skill-item">
+                                    <span class="skill-name">Python</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 85%"></div>
+                                    </div>
+                                    <span class="skill-level">Advanced</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">JavaScript</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 75%"></div>
+                                    </div>
+                                    <span class="skill-level">Intermediate</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">C</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 70%"></div>
+                                    </div>
+                                    <span class="skill-level">Intermediate</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">Java</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 60%"></div>
+                                    </div>
+                                    <span class="skill-level">Basic</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h3>Web Technologies</h3>
+                            <div class="skill-bars">
+                                <div class="skill-item">
+                                    <span class="skill-name">HTML</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 90%"></div>
+                                    </div>
+                                    <span class="skill-level">Advanced</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">CSS</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 85%"></div>
+                                    </div>
+                                    <span class="skill-level">Advanced</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">React</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 70%"></div>
+                                    </div>
+                                    <span class="skill-level">Intermediate</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">Node.js</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 65%"></div>
+                                    </div>
+                                    <span class="skill-level">Intermediate</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h3>Database & Tools</h3>
+                            <div class="skill-bars">
+                                <div class="skill-item">
+                                    <span class="skill-name">SQL</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 80%"></div>
+                                    </div>
+                                    <span class="skill-level">Advanced</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">MySQL</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 75%"></div>
+                                    </div>
+                                    <span class="skill-level">Intermediate</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">Git & GitHub</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 80%"></div>
+                                    </div>
+                                    <span class="skill-level">Advanced</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">VS Code</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 90%"></div>
+                                    </div>
+                                    <span class="skill-level">Advanced</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h3>AI & ML Concepts</h3>
+                            <div class="skill-bars">
+                                <div class="skill-item">
+                                    <span class="skill-name">Machine Learning</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 70%"></div>
+                                    </div>
+                                    <span class="skill-level">Intermediate</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">Flask</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 75%"></div>
+                                    </div>
+                                    <span class="skill-level">Intermediate</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">Data Analysis</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 65%"></div>
+                                    </div>
+                                    <span class="skill-level">Basic</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">DBMS</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 75%"></div>
+                                    </div>
+                                    <span class="skill-level">Intermediate</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section id="projects" class="section">
+                <div class="section-header">
+                    <h2><i class="fas fa-project-diagram"></i> Projects</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <div class="project-icon"><i class="fas fa-utensils"></i></div>
+                            <div class="project-title">
+                                <h3>Restaurant Management System</h3>
+                                <span class="project-tech">MySQL, HTML, CSS, JavaScript, Node.js, React</span>
+                            </div>
+                        </div>
+                        <div class="project-description">
+                            <p>Developed a full-stack restaurant management website with interactive menu display, order handling system, database connectivity, and dynamic user interface. Created an admin panel for managing orders efficiently.</p>
+                        </div>
+                        <div class="project-skills">
+                            <span class="skill-tag">Full-Stack</span>
+                            <span class="skill-tag">Database Design</span>
+                            <span class="skill-tag">UI/UX</span>
+                            <span class="skill-tag">Backend Integration</span>
+                        </div>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-clock"></i>
+                                <span>6 Months</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-users"></i>
+                                <span>Team Project</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-header">
+                            <div class="project-icon"><i class="fas fa-clipboard-check"></i></div>
+                            <div class="project-title">
+                                <h3>Attendance Management System</h3>
+                                <span class="project-tech">Python, Flask, HTML, CSS, JavaScript</span>
+                            </div>
+                        </div>
+                        <div class="project-description">
+                            <p>Built a web-based attendance management system using Flask framework. Features include adding and managing student records, tracking daily attendance, storing data securely in database, and efficient attendance management system.</p>
+                        </div>
+                        <div class="project-skills">
+                            <span class="skill-tag">Backend Development</span>
+                            <span class="skill-tag">Flask</span>
+                            <span class="skill-tag">CRUD Operations</span>
+                            <span class="skill-tag">Database Handling</span>
+                        </div>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-clock"></i>
+                                <span>4 Months</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-user"></i>
+                                <span>Individual Project</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-header">
+                            <div class="project-icon"><i class="fas fa-chart-line"></i></div>
+                            <div class="project-title">
+                                <h3>Machine Learning Project</h3>
+                                <span class="project-tech">Python, ML Libraries, Data Analysis</span>
+                            </div>
+                        </div>
+                        <div class="project-description">
+                            <p>Implemented machine learning algorithms for data analysis and prediction. Worked with various ML models, data preprocessing techniques, and evaluation metrics to solve real-world problems.</p>
+                        </div>
+                        <div class="project-skills">
+                            <span class="skill-tag">Machine Learning</span>
+                            <span class="skill-tag">Data Analysis</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">Algorithm Design</span>
+                        </div>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-clock"></i>
+                                <span>3 Months</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-user"></i>
+                                <span>Academic Project</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Experience Section -->
+            <section id="experience" class="section">
+                <div class="section-header">
+                    <h2><i class="fas fa-briefcase"></i> Experience</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="experience-content">
+                    <div class="experience-card">
+                        <div class="experience-header">
+                            <div class="company-logo">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <div class="experience-info">
+                                <h3>Python & Web Development Intern</h3>
+                                <h4>Bijupattnaik Computer Academy</h4>
+                                <p class="experience-date">3 Months</p>
+                            </div>
+                        </div>
+                        <div class="experience-details">
+                            <ul>
+                                <li>Gained practical exposure to Python programming</li>
+                                <li>Worked on web-based mini projects</li>
+                                <li>Learned frontend technologies and backend fundamentals</li>
+                                <li>Improved problem-solving and debugging skills</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Certifications Section -->
+            <section id="certifications" class="section">
+                <div class="section-header">
+                    <h2><i class="fas fa-certificate"></i> Certifications</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="certifications-grid">
+                    <div class="cert-card">
+                        <div class="cert-icon"><i class="fas fa-shield-alt"></i></div>
+                        <h3>Cyber Security Workshop</h3>
+                        <p>Certified in comprehensive cyber security practices and protocols</p>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-icon"><i class="fas fa-robot"></i></div>
+                        <h3>AI & Machine Learning Workshop</h3>
+                        <p>Certified in artificial intelligence and machine learning fundamentals</p>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h3>NPTEL: The Joy of Computing Using Python</h3>
+                        <p>Completed advanced Python programming certification</p>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-icon"><i class="fas fa-trophy"></i></div>
+                        <h3>College Coding Competitions</h3>
+                        <p>Active participant and winner in various coding competitions</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="section">
+                <div class="section-header">
+                    <h2><i class="fas fa-envelope"></i> Get In Touch</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Ganjam, Odisha, India</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>prangyaparamita20067@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+91 9040560477</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-globe"></i>
+                            <div>
+                                <h4>Available For</h4>
+                                <p>Internships | Projects | Collaborations</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <input type="text" id="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="subject" placeholder="Subject" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Prangya Paramita Pradhan</h3>
+                    <p>AI & ML Enthusiast | Full-Stack Developer</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Prangya Paramita Pradhan. All Rights Reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Cursor Follower -->
+    <div id="cursor-follower"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
